@@ -1,0 +1,9 @@
+TIỂU PANDA 3.0 – TIẾNG TRUNG GIẢN THỂ
+
+1. Giải nén toàn bộ ZIP, giữ nguyên thư mục videos.
+2. Mở index.html bằng Chrome hoặc Edge.
+3. Chọn Phát âm, Video, Bài học, Trò chơi, Luyện viết, Ôn tập.
+4. Phụ huynh có thể sao lưu/khôi phục tiến độ bằng JSON. Nếu chuyển từ bản cũ, các từ 早安/橡皮擦 đã đổi thành 早上好/橡皮.
+5. Đưa index.html và thư mục videos lên GitHub Pages để có link online. Không cần máy chủ trả phí.
+
+12 video MP4 từ slide minh họa và giọng tổng hợp eSpeak tiếng Việt/Quan thoại. Giọng robot, không phải người bản xứ; dùng thẻ nghe trên trình duyệt để luyện thêm nếu có giọng zh-CN. Các video xem offline. Nét viết mẫu là minh họa, chấm đường nét gần đúng. Tiến độ lưu cục bộ.
